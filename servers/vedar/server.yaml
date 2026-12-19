@@ -1,0 +1,16 @@
+name: vedar
+type: remote
+meta:
+  category: travel
+  tags:
+    - travel
+    - tourism
+    - weather
+    - remote
+about:
+  title: Vedar Kamchatka
+  description: Kamchatka (Russia) travel hub - local operator tours with live availability, volcano and safety status, weather, stays and transfers. Booking requests are confirmed by humans, no payments.
+  icon: https://vedarai.ru/icons/icon-400.png
+remote:
+  transport_type: streamable-http
+  url: https://vedarai.ru/api/mcp
